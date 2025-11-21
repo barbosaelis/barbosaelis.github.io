@@ -1,0 +1,44 @@
+{
+    "tipos": [
+        {
+            "categoria": "Cerâmica",
+            "produtos": [
+                {
+                    "nome": "Vaso de Cerâmica",
+                    "descricao": "Vaso decorativo feito à mão, ideal para plantas pequenas.",
+                    "imagem": "../assets/images/guirlanda.jpg"
+                },
+                {
+                    "nome": "Prato Decorativo",
+                    "descricao": "Prato de parede pintado com motivos florais.",
+                    "imagem": "../assets/images/guirlanda.jpg"
+                }
+            ]
+        },
+        {
+            "categoria": "Joalheria",
+            "produtos": [
+                {
+                    "nome": "Colar de Prata",
+                    "descricao": "Colar artesanal com pingente de pedra natural.",
+                    "imagem": "../assets/images/guirlanda.jpg"
+                },
+                {
+                    "nome": "Brincos de Ouro",
+                    "descricao": "Brincos delicados com design exclusivo.",
+                    "imagem": "../assets/images/guirlanda.jpg"
+                }
+            ]
+        },
+        {
+            "categoria": "Tecelagem",
+            "produtos": [
+                {
+                    "nome": "Manta de Algodão",
+                    "descricao": "Manta tecida em tear manual, macia e aconchegante.",
+                    "imagem": "../assets/images/guirlanda.jpg"
+                }
+            ]
+        }
+    ]
+}

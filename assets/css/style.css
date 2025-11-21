@@ -1,0 +1,328 @@
+body {
+    padding-top: 0; /* Remover padding superior, navbar será sobreposta */
+    font-family: "Raleway", sans-serif;
+    color: #444;
+    font-weight: 400;
+}
+
+h1,
+h2,
+h5,
+.navbar-brand {
+    font-family: "Playfair Display", serif;
+    font-weight: 700;
+}
+
+.navbar {
+    background-color: transparent !important; /* Navbar transparente */
+    border-bottom: none; /* Remover borda inferior */
+    position: absolute; /* Posicionar absolutamente para sobrepor */
+    width: 100%;
+    z-index: 1030; /* Garantir que fique acima de outros elementos */
+    transition: background-color 0.3s ease; /* Transição suave para mudança de cor */
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: white !important; /* Links brancos para contraste com a imagem */
+}
+
+.navbar-nav .nav-link.active {
+    color: #c59d5f !important; /* Cor de destaque para o link ativo */
+}
+
+.hero-section {
+    background-image: url("../images/feche-acima-da-flor-macro.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    min-height: 100vh; /* Aumentar altura para preencher a tela */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5); /* Overlay escuro para legibilidade */
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+}
+
+.btn-primary {
+    background-color: #c59d5f;
+    border-color: #c59d5f;
+    border-radius: 50px; /* Botões arredondados */
+    padding: 12px 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #b38b50;
+    border-color: #b38b50;
+}
+
+/* Swiper Styles */
+.product-swiper {
+    width: 100%;
+    padding-top: 20px;
+    padding-bottom: 50px; /* Espaço para a paginação */
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-pagination-bullet-active {
+    background-color: #c59d5f !important; /* Cor da paginação ativa */
+}
+
+.card {
+    width: 290px;
+    border: none;
+    border-radius: 15px;
+    background: transparent;
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.card-title {
+    font-size: 1.2rem;
+}
+
+.card-img-top {
+    display: block;
+    width: 290px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card p {
+    font-size: 1rem;
+}
+
+.product-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.1);
+}
+
+/* Isotope Grid Styles */
+.grid-item {
+    transition:
+/*        transform 0.4s ease,
+*/ opacity 0.4s ease;
+}
+
+/* Category Filter Dropdown Styles */
+.category {
+    width: 300px;
+}
+
+#category-filter.form-select {
+    border-radius: 50px;
+    border-color: #ddd;
+    padding: 10px 20px;
+    transition: all 0.3s ease;
+}
+
+#category-filter.form-select:focus {
+    border-color: #c59d5f !important;
+    box-shadow: 0 0 0 0.25rem rgba(197, 157, 95, 0.25) !important;
+}
+
+/* Choices.js Custom Styles */
+.choices__inner {
+    border-radius: 50px !important;
+    border-color: #ddd !important;
+    padding: 5px 8px !important; /* Reduced padding */
+    background-color: white !important;
+}
+
+.is-focused .choices__inner {
+    border-color: #c59d5f !important;
+    box-shadow: 0 0 0 0.25rem rgba(197, 157, 95, 0.25) !important;
+}
+
+.choices__list--dropdown {
+    border-radius: 8px !important;
+    border-color: #ddd !important;
+    overflow: hidden; /* Ensure border-radius is visible */
+}
+
+.choices__list--dropdown .choices__item {
+    border-radius: 8px !important; /* Apply border-radius to individual items */
+}
+
+.choices__list--dropdown .choices__item--selectable.is-highlighted {
+    background-color: #c59d5f !important;
+    color: white !important;
+}
+
+section {
+    padding: 80px 0;
+}
+
+section#products {
+    background-color: #f8f9fa;
+}
+
+.footer {
+    color: #343a40;
+    padding: 20px 0;
+}
+
+.form-control {
+    border-radius: 0.5rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #555;
+}
+
+/* Modal Styles */
+.modal {
+    position: fixed;
+    z-index: 1050;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: auto;
+    border: 1px solid #888;
+    width: 80%;
+    width: auto;
+    position: relative;
+    border-radius: 15px;
+    box-shadow:
+        0 4px 8px 0 rgba(0, 0, 0, 0.2),
+        0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.product-card-clickable {
+    cursor: pointer;
+}
+
+.card-modal {
+    width: 290px;
+    border: none;
+    background: transparent;
+}
+
+.card-modal h5 {
+    margin: 10px;
+}
+
+.card-modal p {
+    margin: 0 10px;
+}
+.col {
+    display: flex;
+    justify-content: center;
+}
+
+/* Tablet e PC */
+@media (min-width: 768px) {
+    .card-modal {
+        width: 700px;
+        display: flex;
+    }
+
+    .card-modal .card-img-top {
+        width: auto;
+        height: 370px;
+    }
+
+    .card-modal .card-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 50px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: #d9d9d9; /* Fundo branco para o menu hamburguer */
+        border-radius: 15px;
+        padding: 10px;
+    }
+    .navbar-nav {
+        border-radius: 80px;
+        margin-left: auto;
+    }
+    .navbar-nav .nav-link {
+        color: #343a40 !important; /* Links cinzas para contraste */
+    }
+
+    /*
+    .navbar .navbar-brand,
+    .navbar .navbar-nav .nav-link {
+        color: #343a40 !important; /* Links escuros para contraste 
+    } */
+    .card-modal .card-body {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+
+    .card-modal a {
+        margin: 10px;
+    }
+}

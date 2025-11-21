@@ -1,0 +1,34 @@
+{
+    "destaques": [
+        {
+            "nome": "Peça de Cerâmica Única",
+            "descricao": "Uma peça exclusiva, modelada e pintada com carinho, perfeita para decorar seu lar.",
+            "imagem": "./assets/images/guirlanda.jpg"
+        },
+        {
+            "nome": "Joia Artesanal em Prata",
+            "descricao": "Design exclusivo e acabamento impecável, ideal para quem busca elegância e originalidade.",
+            "imagem": "./assets/images/guirlanda.jpg"
+        },
+        {
+            "nome": "Tecelagem Artística",
+            "descricao": "Texturas e cores que transformam qualquer ambiente, trazendo aconchego e estilo.",
+            "imagem": "./assets/images/guirlanda.jpg"
+        },
+        {
+            "nome": "Peça de Cerâmica Única",
+            "descricao": "Uma peça exclusiva, modelada e pintada com carinho, perfeita para decorar seu lar.",
+            "imagem": "./assets/images/guirlanda.jpg"
+        },
+        {
+            "nome": "Joia Artesanal em Prata",
+            "descricao": "Design exclusivo e acabamento impecável, ideal para quem busca elegância e originalidade.",
+            "imagem": "./assets/images/guirlanda.jpg"
+        },
+        {
+            "nome": "Tecelagem Artística",
+            "descricao": "Texturas e cores que transformam qualquer ambiente, trazendo aconchego e estilo.",
+            "imagem": "./assets/images/guirlanda.jpg"
+        }
+    ]
+}
