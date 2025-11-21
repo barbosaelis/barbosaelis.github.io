@@ -19,13 +19,21 @@ document.addEventListener("DOMContentLoaded", () => {
                 // Step 1: Populate the slides first
                 swiperWrapper.innerHTML = ""; // Clear existing slides
                 data.destaques.forEach((product) => {
+                    console.log(toReal);
                     const slide = `
                         <div class="swiper-slide">
                             <div class="card h-100 border-0">
-                                <img src="${product.imagem}" class="card-img-top" alt="${product.nome}">
+                                <img src="${
+                                    product.imagem
+                                }" class="card-img-top" alt="${product.nome}">
                                 <div class="card-body text-center">
                                     <h5 class="card-title">${product.nome}</h5>
-                                    <p class="card-text">${product.descricao}</p>
+                                    <p class="card-price">${toReal(
+                                        product.preco
+                                    )}</p>
+                                    <p class="card-text">${
+                                        product.descricao
+                                    }</p>
                                 </div>
                             </div>
                         </div>

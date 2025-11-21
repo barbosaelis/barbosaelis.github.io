@@ -120,7 +120,14 @@ h5,
     border-radius: 15px;
 }
 
-.card p {
+.card-price {
+    margin: 4px;
+    font-family: "Times New Roman", Times, serif;
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+.card-text {
     font-size: 1rem;
 }
 
@@ -264,13 +271,18 @@ section#products {
     background: transparent;
 }
 
-.card-modal h5 {
+.card-modal .card-title {
     margin: 10px;
 }
 
-.card-modal p {
+.card-modal .card-text {
     margin: 0 10px;
 }
+
+.card-modal .card-price {
+    margin: 0 10px;
+}
+
 .col {
     display: flex;
     justify-content: center;
@@ -293,6 +305,19 @@ section#products {
         flex-direction: column;
         justify-content: space-between;
         padding: 50px;
+    }
+
+    .card-modal .card-title {
+        font-size: 1.4rem;
+    }
+
+    .card-modal .card-text {
+        font-size: 1.2rem;
+    }
+
+    .card-modal .card-price {
+        margin-top: 2rem;
+        font-size: 1.5rem;
     }
 }
 

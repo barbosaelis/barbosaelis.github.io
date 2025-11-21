@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const modalImage = document.getElementById("modalImage");
     const modalTitle = document.getElementById("modalTitle");
     const modalDescription = document.getElementById("modalDescription");
+    const modalPrice = document.getElementById("modalPrice");
     const modalLink = document.getElementById("modalLink");
     const closeButton = document.querySelector(".close-button");
 
@@ -27,12 +28,21 @@ document.addEventListener("DOMContentLoaded", () => {
             productGrid.innerHTML = allProducts
                 .map(
                     (product) => `
-                        <div class="col grid-item ${product.categoria}" data-id="${product.id}">
+                        <div class="col grid-item ${
+                            product.categoria
+                        }" data-id="${product.id}">
                             <div class="card h-100 border-0 product-card-clickable">
-                                <img src="${product.imagem}" class="card-img-top" alt="${product.nome}">
+                                <img src="${
+                                    product.imagem
+                                }" class="card-img-top" alt="${product.nome}">
                                 <div class="card-body text-center">
                                     <h5 class="card-title">${product.nome}</h5>
-                                    <p class="card-text">${product.descricao}</p>
+                                    <p class="card-price">${toReal(
+                                        product.preco
+                                    )}</p>
+                                    <p class="card-text">${
+                                        product.descricao
+                                    }</p>
                                 </div>
                             </div>
                         </div>
@@ -78,6 +88,7 @@ document.addEventListener("DOMContentLoaded", () => {
         modalImage.src = product.imagem;
         modalTitle.textContent = product.nome;
         modalDescription.textContent = product.descricao;
+        modalPrice.textContent = toReal(product.preco);
         let message = `Olá! Tenho interesse no produto: ${product.nome}.`;
         let encodedMessage = encodeURIComponent(message);
         modalLink.href = `https://wa.me/5514998882554?text=${encodedMessage}`;

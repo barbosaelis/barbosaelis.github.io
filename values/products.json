@@ -6,11 +6,13 @@
                 {
                     "nome": "Vaso de Cerâmica",
                     "descricao": "Vaso decorativo feito à mão, ideal para plantas pequenas.",
+                    "preco": 35,
                     "imagem": "../assets/images/guirlanda.jpg"
                 },
                 {
                     "nome": "Prato Decorativo",
                     "descricao": "Prato de parede pintado com motivos florais.",
+                    "preco": 35,
                     "imagem": "../assets/images/guirlanda.jpg"
                 }
             ]
@@ -21,11 +23,13 @@
                 {
                     "nome": "Colar de Prata",
                     "descricao": "Colar artesanal com pingente de pedra natural.",
+                    "preco": 50.5,
                     "imagem": "../assets/images/guirlanda.jpg"
                 },
                 {
                     "nome": "Brincos de Ouro",
                     "descricao": "Brincos delicados com design exclusivo.",
+                    "preco": 50.5,
                     "imagem": "../assets/images/guirlanda.jpg"
                 }
             ]
@@ -36,6 +40,7 @@
                 {
                     "nome": "Manta de Algodão",
                     "descricao": "Manta tecida em tear manual, macia e aconchegante.",
+                    "preco": 50.5,
                     "imagem": "../assets/images/guirlanda.jpg"
                 }
             ]
